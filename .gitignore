@@ -1,0 +1,24 @@
+# Phone backups and logs - personal data, never commit
+PhoneBackups/
+PhoneBackup_*/
+*_20[0-9][0-9][01][0-9][0-3][0-9]_[0-9][0-9][0-9][0-9]/
+manifest.json
+*.log
+storage/
+apps/
+settings/
+
+# Local ADB copy (download it yourself from Google)
+platform-tools/
+
+# Android packages and archives
+*.apk
+*.zip
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.tmp
